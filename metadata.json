@@ -1,0 +1,7 @@
+{
+  "name": "Foodland Store",
+  "description": "A comprehensive sales and inventory management system featuring sales workflows (Order -> Delivery -> Invoice), purchasing, payments, receipts, and PDF reporting.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
